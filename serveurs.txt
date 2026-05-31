@@ -1,0 +1,11 @@
+srv-web01
+srv-web02
+srv-db01
+srv-db02
+srv-mail01
+srv-mail02
+srv-backup01
+srv-backup02
+srv-app01
+srv-app02
+

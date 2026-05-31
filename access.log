@@ -1,0 +1,11 @@
+127.0.0.1 - - [17/May/2026:18:00:00 +0200] "GET /index.php HTTP/1.1" 200 1042 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+192.168.1.15 - - [17/May/2026:18:05:12 +0200] "GET /assets/style.css HTTP/1.1" 200 4512 "http://localhost/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)"
+203.0.113.42 - - [17/May/2026:18:12:35 +0200] "POST /login.php HTTP/1.1" 302 528 "http://localhost/login.php" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64)"
+127.0.0.1 - - [17/May/2026:18:15:01 +0200] "GET /dashboard.php HTTP/1.1" 200 3210 "http://localhost/login.php" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+89.160.20.11 - - [17/May/2026:18:22:47 +0200] "GET /contact.html HTTP/1.1" 404 198 "-" "curl/7.81.0"
+127.0.0.1 - - [18/May/2026:10:00:01 +0200] "GET /index.html HTTP/1.1" 200 3426
+192.168.1.50 - - [18/May/2026:10:01:15 +0200] "GET /images/logo.png HTTP/1.1" 200 12450
+10.0.0.4 - - [18/May/2026:10:02:45 +0200] "GET /admin/login HTTP/1.1" 403 256
+127.0.0.1 - - [18/May/2026:10:05:00 +0200] "POST /api/v1/users HTTP/1.1" 404 1532
+192.168.1.100 - - [18/May/2026:10:06:22 +0200] "GET /checkout HTTP/1.1" 500 523
+10.0.0.12 - - [18/May/2026:10:07:10 +0200] "GET /old-page HTTP/1.1" 302 0
